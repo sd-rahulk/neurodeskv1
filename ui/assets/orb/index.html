@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EsperAI Voice Mode Interface</title>
+    <link rel="stylesheet" href="esper_animation.css">
+</head>
+<body>
+    <div class="lava startup"></div>
+    <div class="sphere startup"></div>
+    <script>
+        
+        function setState(state) {
+    const sphere = document.querySelector('.sphere');
+    const lava = document.querySelector('.lava');
+
+    // Remove all states
+    sphere.classList.remove('idle', 'listening', 'thinking', 'speaking');
+    lava.classList.remove('idle', 'listening', 'thinking', 'speaking');
+
+    // Add new state
+    sphere.classList.add(state);
+    lava.classList.add(state);
+}
+    </script>
+</body>
+</html>
